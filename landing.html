@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Шиномонтаж garage — Ростиславська, 2</title>
-  <meta name="description" content="Швидкий шиномонтаж, сезонна заміна та зберігання шин на Ростиславській, 2 у Києві.">
+  <meta name="description" content="Швидкий шиномонтаж на Ростиславській, 2: заміна шин, балансування коліс, ремонт проколів.">
   <style>
     :root {
       --bg: oklch(13% 0.012 250);
@@ -28,9 +28,10 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; overflow-x: clip; }
     body {
       margin: 0;
+      overflow-x: clip;
       background:
         linear-gradient(135deg, rgb(255 255 255 / 0.03) 0 25%, transparent 25% 50%, rgb(255 255 255 / 0.025) 50% 75%, transparent 75%) 0 0 / 28px 28px,
         var(--bg);
@@ -262,7 +263,7 @@
 
     .services {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 10px;
     }
     .service {
@@ -276,7 +277,6 @@
       gap: 18px;
     }
     .service.confirmed { border-top: 5px solid var(--yellow); }
-    .service.needs-check { border-top: 5px solid var(--red); }
     .service-icon {
       width: 42px;
       height: 42px;
@@ -289,18 +289,6 @@
       font-weight: 900;
     }
     .service h3 { font-size: 22px; line-height: 1.05; }
-    .tag {
-      display: inline-flex;
-      width: fit-content;
-      min-height: 28px;
-      align-items: center;
-      padding: 0 9px;
-      border: 1px solid var(--line-light);
-      border-radius: 999px;
-      font-family: var(--font-mono);
-      font-size: 12px;
-      color: var(--muted-dark);
-    }
     .service a { font-weight: 850; color: var(--red); }
 
     .why-grid {
@@ -483,19 +471,6 @@
       justify-content: space-between;
       gap: 18px;
     }
-    .mobile-cta {
-      display: none;
-      position: fixed;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      z-index: 30;
-      padding: 10px;
-      background: rgb(14 16 18 / 0.92);
-      border-top: 1px solid rgb(255 255 255 / 0.14);
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
 
     @media (max-width: 980px) {
       .nav { grid-template-columns: auto 1fr auto; }
@@ -533,7 +508,9 @@
       .hero-inner { padding-top: 230px; gap: 20px; }
       h1 {
         max-width: 100%;
-        font-size: clamp(40px, 12.2vw, 56px);
+        font-size: clamp(32px, 9.2vw, 42px);
+        line-height: 0.92;
+        overflow-wrap: anywhere;
       }
       .hero-sub { font-size: 18px; }
       .hero-actions .btn { width: 100%; }
@@ -547,8 +524,7 @@
       .gallery figure:nth-child(6) { grid-row: span 1; }
       .why-photo { min-height: 340px; }
       .contact-item { grid-template-columns: 1fr; gap: 6px; }
-      .mobile-cta { display: grid; }
-      footer { padding-bottom: 98px; }
+      footer { padding-bottom: 38px; }
     }
   </style>
 </head>
@@ -561,8 +537,6 @@
       </a>
       <div class="navlinks">
         <a href="#services" data-i18n="nav_services">Послуги</a>
-        <a href="#photos" data-i18n="nav_photos">Фото</a>
-        <a href="#trust" data-i18n="nav_trust">Довіра</a>
         <a href="#contacts" data-i18n="nav_contacts">Контакти</a>
       </div>
       <div class="lang" aria-label="Перемикач мови">
@@ -580,28 +554,27 @@
     <section class="hero" aria-label="Шиномонтаж garage">
       <div class="hero-inner">
         <div>
-          <p class="eyebrow" data-i18n="hero_kicker">Ростиславська, 2 · Київ</p>
-          <h1><span data-i18n="hero_title_a">Шиномонтаж</span> <span>garage</span></h1>
-          <p class="hero-sub" data-i18n="hero_sub">Шиномонтаж біля вас у Києві: сезонна заміна, робота з колесами та зберігання шин на Ростиславській, 2. Подзвоніть і уточніть вільний час.</p>
+          <p class="eyebrow" data-i18n="hero_kicker">Шиномонтаж garage · Ростиславська, 2</p>
+          <h1 data-i18n="hero_title">Швидкий шиномонтаж на Ростиславській, 2</h1>
+          <p class="hero-sub" data-i18n="hero_sub">Сезонна заміна шин, балансування та ремонт проколів на Ростиславській, 2. Подзвоніть або залиште заявку перед виїздом.</p>
           <div class="hero-actions" aria-label="Основні дії">
             <a class="btn btn-primary" href="tel:+380633775955" data-i18n="cta_call">Подзвонити</a>
-            <a class="btn btn-light" href="https://www.google.com/maps/search/?api=1&query=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%A0%D0%BE%D1%81%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%202%2C%20%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noreferrer" data-i18n="cta_route">Прокласти маршрут</a>
-            <a class="btn btn-outline" href="booking.html" data-i18n="cta_book">Записатися</a>
+            <a class="btn btn-light" href="booking.html" data-i18n="cta_request">Залишити заявку</a>
           </div>
           <div class="chips" aria-label="Факти">
-            <span class="chip" data-i18n="chip_rating">5,0 на Google Maps</span>
-            <span class="chip" data-i18n="chip_photos">Свіжі фото 2025–2026</span>
-            <span class="chip" data-i18n="chip_address">Київ, Ростиславська 2</span>
+            <span class="chip" data-i18n="chip_rating">5.0 на Google Maps</span>
+            <span class="chip" data-i18n="chip_reviews">550+ відгуків</span>
+            <span class="chip" data-i18n="chip_address">Ростиславська, 2 · Київ</span>
           </div>
         </div>
         <aside class="hero-card" aria-label="Коротко про місце">
           <img src="mpmu9e2v-fresh-80-2025.jpg" alt="Автомобіль біля боксу шиномонтажу garage">
           <div class="hero-card-body">
             <strong data-i18n="hero_card_title">Реальний бокс, реальні машини</strong>
-            <p class="muted" data-i18n="hero_card_text">На фото видно фасад, процес роботи з колесами та зону зберігання шин.</p>
+            <p class="muted" data-i18n="hero_card_text">На фото видно фасад, робочу зону та машини клієнтів біля боксу.</p>
             <div class="status-row">
               <span data-i18n="today_hours">Сьогодні: 08:00–22:00, повний графік уточнити</span>
-              <span class="rating">5,0</span>
+              <span class="rating">5.0</span>
             </div>
           </div>
         </aside>
@@ -612,117 +585,49 @@
       <div class="shell">
         <div class="section-head">
           <h2 data-i18n="services_title">Що можна зробити</h2>
-          <p class="section-lede" data-i18n="services_lede">Короткий практичний список без зайвого маркетингу. Якщо потрібні балансування, ремонт проколу чи перевірка тиску — краще уточнити телефоном.</p>
+          <p class="section-lede" data-i18n="services_lede">Базові послуги, які найчастіше потрібні водіям на районі.</p>
         </div>
         <div class="services">
           <article class="service confirmed">
             <div>
               <span class="service-icon">01</span>
-              <h3 data-i18n="service_1_title">Сезонна заміна шин</h3>
+              <h3 data-i18n="service_1_title">Заміна шин</h3>
             </div>
-            <p class="muted" data-i18n="service_1_text">Швидко переобують авто до сезону. Краще дзвонити заздалегідь, щоб не чекати в черзі.</p>
-            <a href="tel:+380633775955" data-i18n="service_action_call">Уточнити час</a>
+            <p class="muted" data-i18n="service_1_text">Заміна комплекту шин із перевіркою стану коліс перед виїздом.</p>
+            <a href="booking.html" data-i18n="service_action_book">Залишити заявку</a>
           </article>
           <article class="service confirmed">
             <div>
               <span class="service-icon">02</span>
-              <h3 data-i18n="service_2_title">Шиномонтаж</h3>
+              <h3 data-i18n="service_2_title">Балансування коліс</h3>
             </div>
-            <p class="muted" data-i18n="service_2_text">Робота з колесами в реальному локальному боксі на Ростиславській.</p>
-            <a href="booking.html" data-i18n="service_action_book">Запит на запис</a>
+            <p class="muted" data-i18n="service_2_text">Балансування після заміни шин або при вібрації на швидкості.</p>
+            <a href="booking.html" data-i18n="service_action_book">Залишити заявку</a>
           </article>
           <article class="service confirmed">
             <div>
               <span class="service-icon">03</span>
-              <h3 data-i18n="service_3_title">Зберігання шин</h3>
+              <h3 data-i18n="service_3_title">Ремонт проколів</h3>
             </div>
-            <p class="muted" data-i18n="service_3_text">Послуга видима на фото вивіски. Умови, період і вартість потрібно підтвердити.</p>
-            <a href="#contacts" data-i18n="service_action_details">Дізнатися деталі</a>
+            <p class="muted" data-i18n="service_3_text">Швидкий ремонт проколу, щоб безпечно повернутись у рух.</p>
+            <a href="booking.html" data-i18n="service_action_book">Залишити заявку</a>
           </article>
-          <article class="service needs-check">
+          <article class="service confirmed">
             <div>
               <span class="service-icon">04</span>
-              <h3 data-i18n="service_4_title">Балансування та дрібний ремонт</h3>
+              <h3 data-i18n="service_4_title">Сезонне перевзування</h3>
             </div>
-            <p class="muted" data-i18n="service_4_text">Балансування, ремонт проколів, підкачка й перевірка тиску додані як список для уточнення.</p>
-            <span class="tag" data-i18n="needs_confirm">?</span>
+            <p class="muted" data-i18n="service_4_text">Підготуємо авто до сезону без довгого очікування в черзі.</p>
+            <a href="booking.html" data-i18n="service_action_book">Залишити заявку</a>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="shell">
-        <div class="section-head">
-          <h2 data-i18n="why_title">Чому сюди їдуть</h2>
-          <p class="section-lede" data-i18n="why_lede">Сайт продає довіру через конкретику: місце видно, машини видно, телефон і адреса поруч.</p>
-        </div>
-        <div class="why-grid">
-          <div class="why-photo"><img src="mpmu9e26-fresh-64-2025.jpg" alt="Зелений автомобіль біля шиномонтажу garage"></div>
-          <div class="reasons">
-            <div class="reason"><b data-i18n="why_1_title">Реальне місце, не абстрактний сервіс</b><span data-i18n="why_1_text">Фасад GARAGE, вивіска «Шиномонтаж», вхід у бокс і робоча зона є на фото.</span></div>
-            <div class="reason"><b data-i18n="why_2_title">Видно процес і машини клієнтів</b><span data-i18n="why_2_text">Кадри не глянцеві, зате чесні: автомобілі біля боксу, колеса, обладнання, майстер у роботі.</span></div>
-            <div class="reason"><b data-i18n="why_3_title">Зручно для району</b><span data-i18n="why_3_text">Адреса на Ростиславській, 2 підходить для швидкого локального візиту без довгої поїздки містом.</span></div>
-            <div class="reason"><b data-i18n="why_4_title">Проста комунікація</b><span data-i18n="why_4_text">Головна дія — подзвонити, уточнити вільний час і спокійно приїхати.</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="light" id="photos">
-      <div class="shell">
-        <div class="section-head">
-          <h2 data-i18n="gallery_title">Живі фото місця</h2>
-          <p class="section-lede" data-i18n="gallery_lede">Не стокова галерея: фасад, машини у боксу, вивіска зберігання шин, процес роботи та крупні деталі.</p>
-        </div>
-        <div class="gallery" aria-label="Галерея шиномонтажу">
-          <figure><img src="mpmu9dz1-fresh-09-2026.jpg" alt="Червоний автомобіль біля фасаду GARAGE"><figcaption data-i18n="cap_1">Фасад GARAGE і робота біля авто</figcaption></figure>
-          <figure><img src="mpmu9dzm-fresh-12-2026.jpg" alt="Вивіска зберігання шин біля гаража"><figcaption data-i18n="cap_2">Зберігання шин видно на місці</figcaption></figure>
-          <figure><img src="mpmu9dzx-fresh-20-2025.jpg" alt="Фасад з жовтою вивіскою шиномонтаж"><figcaption data-i18n="cap_3">Жовта вивіска «Шиномонтаж»</figcaption></figure>
-          <figure><img src="mpmu9e0a-fresh-40-2025.jpg" alt="Майстер працює з колесом у боксі"><figcaption data-i18n="cap_4">Робочий процес у боксі</figcaption></figure>
-          <figure><img src="mpmu9e0n-fresh-60-2025.jpg" alt="Вечірній фасад гаража"><figcaption data-i18n="cap_5">Бокс працює у вечірній час</figcaption></figure>
-          <figure><img src="mpmu9e15-fresh-61-2025.jpg" alt="Зелений автомобіль біля шиномонтажу"><figcaption data-i18n="cap_6">Машини клієнтів біля боксу</figcaption></figure>
-          <figure><img src="mpmu9e1q-fresh-63-2025.jpg" alt="Вхід у бокс і колесо на обладнанні"><figcaption data-i18n="cap_7">Колесо на обладнанні</figcaption></figure>
-          <figure><img src="mpmu9e2v-fresh-80-2025.jpg" alt="Автомобіль на шиномонтажі"><figcaption data-i18n="cap_8">Сезонна переобувка на місці</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="season">
-      <div class="shell">
-        <div class="season-card">
-          <div class="season-copy">
-            <p class="eyebrow" data-i18n="season_kicker">Сезонний запис</p>
-            <h2 data-i18n="season_title">Не тягніть до черг</h2>
-            <p data-i18n="season_text">Запишіться на переобувку заздалегідь: короткий дзвінок допоможе зрозуміти вільний час і не стояти зайве.</p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="tel:+380633775955" data-i18n="cta_call">Подзвонити</a>
-              <a class="btn btn-outline" href="booking.html" data-i18n="cta_book">Записатися</a>
+          <article class="service confirmed">
+            <div>
+              <span class="service-icon">05</span>
+              <h3 data-i18n="service_5_title">Перевірка тиску</h3>
             </div>
-          </div>
-          <div class="season-photo"><img src="mpmu9e1q-fresh-63-2025.jpg" alt="Колесо та фасад шиномонтажу garage"></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="light" id="trust">
-      <div class="shell">
-        <div class="section-head">
-          <h2 data-i18n="proof_title">Соціальна довіра без вигаданих відгуків</h2>
-            <p class="section-lede" data-i18n="proof_lede">Показуємо підтверджений рейтинг і чесно залишаємо місце для реальних відгуків після погодження або експорту.</p>
-        </div>
-        <div class="proof-grid">
-          <aside class="score">
-            <span class="big">5,0</span>
-            <strong data-i18n="score_title">Google Maps</strong>
-            <p class="muted" data-i18n="score_text">Кількість відгуків у обмеженій версії Maps не відобразилась.</p>
-          </aside>
-          <div class="review-points">
-            <div class="review-point"><b data-i18n="review_1_title">Швидкість</b><p class="muted" data-i18n="review_1_text">Що варто показати у реальних відгуках: чи швидко переобули авто.</p></div>
-            <div class="review-point"><b data-i18n="review_2_title">Акуратність</b><p class="muted" data-i18n="review_2_text">Як працюють з колесами, дисками та тиском.</p></div>
-            <div class="review-point"><b data-i18n="review_3_title">Чесність</b><p class="muted" data-i18n="review_3_text">Чи зрозуміло пояснюють роботу і не нав'язують зайве.</p></div>
-            <div class="review-point"><b data-i18n="review_4_title">Розташування</b><p class="muted" data-i18n="review_4_text">Наскільки зручно заїхати локальним жителям району.</p></div>
-          </div>
+            <p class="muted" data-i18n="service_5_text">Перевіримо тиск у шинах і підкажемо оптимальні значення для сезону.</p>
+            <a href="booking.html" data-i18n="service_action_book">Залишити заявку</a>
+          </article>
         </div>
       </div>
     </section>
@@ -763,45 +668,41 @@
     </div>
   </footer>
 
-  <div class="mobile-cta" aria-label="Швидкі дії">
-    <a class="btn btn-primary" href="tel:+380633775955" data-i18n="cta_call">Подзвонити</a>
-    <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%D0%B2%D1%83%D0%BB%D0%B8%D1%86%D1%8F%20%D0%A0%D0%BE%D1%81%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%B0%2C%202%2C%20%D0%9A%D0%B8%D1%97%D0%B2" target="_blank" rel="noreferrer" data-i18n="cta_route">Прокласти маршрут</a>
-  </div>
-
   <script>
     const copy = {
       uk: {},
       ru: {
         nav_services: "Услуги",
         nav_photos: "Фото",
-        nav_trust: "Доверие",
         nav_contacts: "Контакты",
         cta_call: "Позвонить",
         cta_book: "Записаться",
+        cta_request: "Оставить заявку",
         cta_route: "Проложить маршрут",
-        hero_kicker: "Ростиславская, 2 · Киев",
-        hero_title_a: "Шиномонтаж",
-        hero_sub: "Шиномонтаж рядом с вами в Киеве: сезонная замена, работа с колесами и хранение шин на Ростиславской, 2. Позвоните и уточните свободное время.",
-        chip_rating: "5,0 на Google Maps",
-        chip_photos: "Свежие фото 2025–2026",
-        chip_address: "Киев, Ростиславская 2",
+        hero_kicker: "Шиномонтаж garage · Ростиславская, 2",
+        hero_title: "Быстрый шиномонтаж на Ростиславской, 2",
+        hero_sub: "Сезонная замена шин, балансировка и ремонт проколов на Ростиславской, 2. Позвоните или оставьте заявку перед выездом.",
+        chip_rating: "5.0 на Google Maps",
+        chip_reviews: "550+ отзывов",
+        chip_address: "Ростиславская, 2 · Киев",
         hero_card_title: "Реальный бокс, реальные машины",
-        hero_card_text: "На фото видно фасад, процесс работы с колесами и зону хранения шин.",
+        hero_card_text: "На фото видно фасад, рабочую зону и машины клиентов у бокса.",
         today_hours: "Сегодня: 08:00–22:00, полный график уточнить",
         services_title: "Что можно сделать",
-        services_lede: "Короткий практичный список без лишнего маркетинга. Если нужны балансировка, ремонт прокола или проверка давления — лучше уточнить по телефону.",
-        service_1_title: "Сезонная замена шин",
-        service_1_text: "Быстро переобуют авто к сезону. Лучше звонить заранее, чтобы не ждать в очереди.",
-        service_2_title: "Шиномонтаж",
-        service_2_text: "Работа с колесами в реальном локальном боксе на Ростиславской.",
-        service_3_title: "Хранение шин",
-        service_3_text: "Услуга видна на фото вывески. Условия, период и стоимость нужно подтвердить.",
-        service_4_title: "Балансировка и мелкий ремонт",
-        service_4_text: "Балансировка, ремонт проколов, подкачка и проверка давления добавлены как список для уточнения.",
-        service_action_call: "Уточнить время",
-        service_action_book: "Запрос на запись",
+        services_lede: "Базовые услуги, которые чаще всего нужны водителям рядом.",
+        service_1_title: "Замена шин",
+        service_1_text: "Замена комплекта шин с проверкой состояния колес перед выездом.",
+        service_2_title: "Балансировка колес",
+        service_2_text: "Балансировка после замены шин или при вибрации на скорости.",
+        service_3_title: "Ремонт проколов",
+        service_3_text: "Быстрый ремонт прокола, чтобы безопасно вернуться в движение.",
+        service_4_title: "Сезонное переобувание",
+        service_4_text: "Подготовим авто к сезону без долгого ожидания в очереди.",
+        service_5_title: "Проверка давления",
+        service_5_text: "Проверим давление в шинах и подскажем оптимальные значения на сезон.",
+        service_action_call: "Позвонить",
+        service_action_book: "Оставить заявку",
         service_action_details: "Узнать детали",
-        needs_confirm: "?",
         why_title: "Почему сюда едут",
         why_lede: "Сайт продает доверие через конкретику: место видно, машины видно, телефон и адрес рядом.",
         why_1_title: "Реальное место, не абстрактный сервис",
@@ -813,9 +714,9 @@
         why_4_title: "Простая коммуникация",
         why_4_text: "Главное действие — позвонить, уточнить свободное время и спокойно приехать.",
         gallery_title: "Живые фото места",
-        gallery_lede: "Не стоковая галерея: фасад, машины у бокса, вывеска хранения шин, процесс работы и крупные детали.",
+        gallery_lede: "Актуальные фото места: фасад, рабочая зона, машины у бокса и детали процесса.",
         cap_1: "Фасад GARAGE и работа у авто",
-        cap_2: "Хранение шин видно на месте",
+        cap_2: "Фасад и вход в бокс",
         cap_3: "Желтая вывеска «Шиномонтаж»",
         cap_4: "Рабочий процесс в боксе",
         cap_5: "Бокс работает в вечернее время",
@@ -825,10 +726,10 @@
         season_kicker: "Сезонная запись",
         season_title: "Не тяните до очередей",
         season_text: "Запишитесь на переобувку заранее: короткий звонок поможет понять свободное время и не стоять лишнее.",
-        proof_title: "Социальное доверие без выдуманных отзывов",
-        proof_lede: "Показываем подтвержденный рейтинг и честно оставляем место для реальных отзывов после согласования или экспорта.",
+        proof_title: "Рейтинг и отзывы Google",
+        proof_lede: "Коротко показываем главное перед выездом: рейтинг и количество отзывов.",
         score_title: "Google Maps",
-        score_text: "Количество отзывов в ограниченной версии Maps не отобразилось.",
+        score_text: "Рейтинг 5.0 на Google Maps · 550+ отзывов.",
         review_1_title: "Скорость",
         review_1_text: "Что стоит показать в реальных отзывах: быстро ли переобули авто.",
         review_2_title: "Аккуратность",

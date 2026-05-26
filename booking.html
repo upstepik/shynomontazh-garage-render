@@ -283,12 +283,12 @@
           </div>
         </div>
         <aside class="facts-card" aria-label="Контактні дані">
-          <img src="mpmu9dzm-fresh-12-2026.jpg" alt="Фасад GARAGE і банер зберігання шин">
+          <img src="mpmu9dzm-fresh-12-2026.jpg" alt="Фасад GARAGE і банер біля боксу">
           <div class="facts-body">
             <div class="fact-row"><small data-i18n="label_address">Адреса</small><strong>вулиця Ростиславська, 2, Київ, 02000</strong></div>
             <div class="fact-row"><small data-i18n="label_phone">Телефон</small><strong><a href="tel:+380633775955">063 377 5955</a></strong></div>
             <div class="fact-row"><small data-i18n="label_hours">Графік</small><strong data-i18n="hours">Сьогодні: 08:00–22:00, повний графік уточнити</strong></div>
-            <div class="fact-row"><small>Google</small><strong data-i18n="rating">5,0 на Google Maps</strong></div>
+            <div class="fact-row"><small>Google</small><strong data-i18n="rating">5.0 на Google Maps</strong></div>
           </div>
         </aside>
       </section>
@@ -308,10 +308,11 @@
           <label>
             <span data-i18n="services_label">Що потрібно</span>
             <span class="checklist">
-              <span class="option"><input type="checkbox" name="service" value="season"> <span data-i18n="check_season">Сезонна заміна</span></span>
-              <span class="option"><input type="checkbox" name="service" value="mount"> <span data-i18n="check_mount">Шиномонтаж</span></span>
-              <span class="option"><input type="checkbox" name="service" value="storage"> <span data-i18n="check_storage">Зберігання шин</span></span>
-              <span class="option"><input type="checkbox" name="service" value="check"> <span data-i18n="check_other">Уточнити послугу</span></span>
+              <span class="option"><input type="checkbox" name="service" value="replace"> <span data-i18n="check_replace">Заміна шин</span></span>
+              <span class="option"><input type="checkbox" name="service" value="balance"> <span data-i18n="check_balance">Балансування коліс</span></span>
+              <span class="option"><input type="checkbox" name="service" value="puncture"> <span data-i18n="check_puncture">Ремонт проколів</span></span>
+              <span class="option"><input type="checkbox" name="service" value="season"> <span data-i18n="check_season">Сезонне перевзування</span></span>
+              <span class="option"><input type="checkbox" name="service" value="pressure"> <span data-i18n="check_pressure">Перевірка тиску</span></span>
             </span>
           </label>
           <label><span data-i18n="comment_label">Коментар</span><textarea name="comment" placeholder="Марка авто, розмір шин, що потрібно уточнити"></textarea></label>
@@ -341,7 +342,7 @@
         label_phone: "Телефон",
         label_hours: "График",
         hours: "Сегодня: 08:00–22:00, полный график уточнить",
-        rating: "5,0 на Google Maps",
+        rating: "5.0 на Google Maps",
         form_title: "Запрос на запись",
         form_lede: "Оставьте данные, чтобы мастер быстро понял, что нужно, и подтвердил время по телефону.",
         name_label: "Имя",
@@ -350,10 +351,11 @@
         time_label: "Время",
         time_any: "Любое",
         services_label: "Что нужно",
-        check_season: "Сезонная замена",
-        check_mount: "Шиномонтаж",
-        check_storage: "Хранение шин",
-        check_other: "Уточнить услугу",
+        check_replace: "Замена шин",
+        check_balance: "Балансировка колес",
+        check_puncture: "Ремонт проколов",
+        check_season: "Сезонное переобувание",
+        check_pressure: "Проверка давления",
         comment_label: "Комментарий",
         notice: "После отправки увидите короткий итог запроса. Если срочно, лучше сразу звонить.",
         submit: "Подготовить запрос"
@@ -379,7 +381,7 @@
       const form = new FormData(event.currentTarget);
       const name = form.get("name") || "клієнт";
       const phone = form.get("phone") || "телефон";
-      const services = form.getAll("service").join(", ") || "послугу уточнити";
+      const services = form.getAll("service").join(", ") || "послуги не обрані";
       const lang = document.documentElement.lang;
       formStatus.textContent = lang === "ru"
         ? `Запрос подготовлен: ${name}, ${phone}, услуги: ${services}. Позвоните, чтобы подтвердить ближайшее время.`
