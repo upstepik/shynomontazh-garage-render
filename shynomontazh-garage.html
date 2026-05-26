@@ -1,0 +1,189 @@
+
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шиномонтаж garage — Київ</title>
+  <meta name="description" content="Шиномонтаж garage на Ростиславській, 2 у Києві. Запис, маршрут і контактний телефон.">
+  <style>
+    :root {
+      --bg: oklch(13% 0.012 250);
+      --surface: oklch(98% 0.004 95);
+      --fg: oklch(97% 0.004 95);
+      --fg-dark: oklch(17% 0.012 250);
+      --muted: oklch(72% 0.01 250);
+      --yellow: oklch(86% 0.16 92);
+      --red: oklch(58% 0.19 31);
+      --line: rgb(255 255 255 / 0.16);
+      --font-display: "Arial Narrow", "Roboto Condensed", "Segoe UI", system-ui, sans-serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", "IBM Plex Mono", Consolas, monospace;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    html { overflow-x: clip; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      overflow-x: clip;
+      background:
+        linear-gradient(90deg, rgb(8 9 10 / 0.82), rgb(8 9 10 / 0.34)),
+        url("mpmu9dz1-fresh-09-2026.jpg") center / cover no-repeat;
+      color: var(--fg);
+      font-family: var(--font-body);
+      display: grid;
+      align-items: end;
+    }
+    a { color: inherit; text-decoration: none; }
+    .shell {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: clamp(30px, 7vw, 86px) 0;
+    }
+    .brand {
+      display: inline-grid;
+      grid-template-columns: 44px auto;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 24px;
+      font-weight: 850;
+      text-transform: uppercase;
+    }
+    .mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 4px;
+      background: var(--yellow);
+      color: var(--fg-dark);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-weight: 900;
+      border: 2px solid var(--red);
+    }
+    h1 {
+      max-width: 920px;
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(54px, 10vw, 120px);
+      line-height: 0.9;
+      text-transform: uppercase;
+    }
+    p {
+      max-width: 680px;
+      margin: 18px 0 0;
+      color: oklch(91% 0.006 95);
+      font-size: clamp(18px, 2.2vw, 24px);
+      line-height: 1.42;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 34px;
+      max-width: 860px;
+    }
+    .card {
+      min-height: 210px;
+      display: grid;
+      align-content: space-between;
+      gap: 20px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgb(14 16 18 / 0.82);
+      backdrop-filter: blur(12px);
+    }
+    .card strong {
+      display: block;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1;
+      text-transform: uppercase;
+      font-family: var(--font-display);
+    }
+    .card span {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .btn {
+      width: fit-content;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 17px;
+      border-radius: 6px;
+      font-weight: 850;
+      background: var(--yellow);
+      color: var(--fg-dark);
+    }
+    .card .btn { color: var(--fg-dark); }
+    .facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+    .chip {
+      min-height: 34px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgb(14 16 18 / 0.68);
+      font-size: 13px;
+      font-weight: 800;
+    }
+    @media (max-width: 680px) {
+      body {
+        align-items: stretch;
+        background:
+          linear-gradient(180deg, rgb(8 9 10 / 0.35), rgb(8 9 10 / 0.96) 46%),
+          url("mpmu9dz1-fresh-09-2026.jpg") center top / auto 56vh no-repeat,
+          var(--bg);
+      }
+      .shell { width: min(100% - 22px, 1120px); padding-top: 45vh; }
+      .cards { grid-template-columns: 1fr; }
+      h1 {
+        max-width: 100%;
+        font-size: clamp(40px, 12.8vw, 56px);
+      }
+      .card { min-height: 180px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <a class="brand" href="landing.html" aria-label="Відкрити landing.html">
+      <span class="mark">G</span>
+      <span>Шиномонтаж garage</span>
+    </a>
+    <h1>Шиномонтаж біля вас у Києві</h1>
+    <p>Реальний локальний бокс на Ростиславській, 2: сезонна заміна, шиномонтаж і зберігання шин. Подзвоніть або залиште запит перед виїздом.</p>
+    <div class="facts" aria-label="Ключові факти">
+      <span class="chip">5,0 Google Maps</span>
+      <span class="chip">Ростиславська, 2</span>
+      <span class="chip">063 377 5955</span>
+      <span class="chip">Фото 2025–2026</span>
+    </div>
+    <div class="cards">
+      <a class="card" href="landing.html">
+        <span>
+          <strong>Сайт</strong>
+          Подивитися послуги, фото місця, рейтинг, адресу і швидкі дії для дзвінка або маршруту.
+        </span>
+        <span class="btn">Відкрити</span>
+      </a>
+      <a class="card" href="booking.html">
+        <span>
+          <strong>Запис</strong>
+          Залишити короткий запит, подзвонити або відкрити маршрут до боксу на Ростиславській.
+        </span>
+        <span class="btn">Відкрити запис</span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
